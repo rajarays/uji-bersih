@@ -1,0 +1,4 @@
+[project]
+name = "uji-py-bermasalah"
+version = "0.0.1"
+dependencies = ["mcp"]
